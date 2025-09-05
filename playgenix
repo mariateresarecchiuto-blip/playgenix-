@@ -1,0 +1,11 @@
+short-trip/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+    ├── tram.png
+    ├── background1.png
+    ├── background2.png
+    ├── background3.png
+    ├── bell.mp3
+    └── ambient.mp3
